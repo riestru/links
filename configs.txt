@@ -41,7 +41,12 @@ ss://904af272-31b5-4b73-9275-bb2b35d09acd@189.74.115.20:443?flow=xtls-rprx-visio
 ss://9ab2f072-0e12-4a3c-a5bc-69ba8926a96b@43.198.99.24:23001/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=rjQBWTiJ4Oaj1V0ELdfqMS4dien8uiJM14OZAP0DQE4&sid=111ffe0dca2302c6#%F0%9F%87%AD%F0%9F%87%B0%20%2010%20%40Koshitsu
 ss://9e92bb57-2332-4c30-bb97-f269a94e53a3@204.138.145.163:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.microsoft.com&fp=chrome&security=reality&pbk=SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s&sid=296654cee8d6832e#%F0%9F%87%BA%F0%9F%87%B8%20%2013%20%40Koshitsu
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM@54.179.28.97:8443#%40Koshitsu
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpPWWRmYXJrUlAtX3ZGV3lXMW1HYnVjazJfSWh1ZS1sNw@45.15.164.214:1080#%F0%9F%87%B7%F0%9F%87%BAGame
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuUkNiWVVxNFRaX3NlbFZYR09iaFlISU1XTjcyYzBDVw@45.145.15.232:1080#%F0%9F%87%B7%F0%9F%87%BA%20russiya-game
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.90:19999#%F0%9F%87%A9%F0%9F%87%AA%20DE-Frankfurt-shadowsocks%0A%20%20@Koshitsu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.211.120.107:19999#%F0%9F%87%BA%F0%9F%87%B8New%20York
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.193:19999#%F0%9F%87%B3%F0%9F%87%B1%20NL-Netherlands175-shadowsock%0A@Koshitsu
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999#%F0%9F%87%A9%F0%9F%87%AA%20DE-Frankfurt-shadowsocks%0A@Koshitsu
 ss://a18814d7-0789-4716-812a-8fba3e829ce1@149.248.20.98:443?encryption=auto&security=none&type=tcp#@Koshitsu
 ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@142.214.215.218:19999#%F0%9F%87%BA%F0%9F%87%B8Panelsz%20hchili%20cykdayjsz%20happ%20kot%20duzmani%20ovredyan%20arzan%20bahadan%20kod%20azndan%20hepdelap%20isleya%20arkayn%20satvam%20bilyanz%20heme%20ugurny%20doly%20ovredyan%20kodlary%20test%20berp%20bilyan%20halal%20hemise%20imoda%20yazn%2062008376%F0%9F%A6%8B
 ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@188.208.51.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20Panelsz%20hchili%20cykdayjsz%20happ%20kot%20duzmani%20ovredyan%20arzan%20bahadan%20kod%20azndan%20hepdelap%20isleya%20arkayn%20satvam%20bilyanz%20heme%20ugurny%20doly%20ovredyan%20kodlary%20test%20berp%20bilyan%20halal%20hemise%20imoda%20yazn%2062008376%F0%9F%A6%8B
