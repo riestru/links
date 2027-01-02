@@ -1,6 +1,10 @@
 hysteria://fanvpn.634570.xyz:33667/?auth=fanvpn.net&alpn=hysteria#%F0%9F%87%BA%F0%9F%87%B8%40Koshitsu
+ss://2022-blake3-aes-128-gcm:GzDq2RhPrmHZZfKXYXntzw==@38.150.35.70:8444#%F0%9F%87%BA%F0%9F%87%B8@Koshitsu
+ss://3a64969c-f577-4d40-bed2-8d33b9c47783@95.169.4.17:27431?security=reality&encryption=none&pbk=v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=intel.com&sid=993414f0bb#%F0%9F%87%BA%F0%9F%87%B8%40Koshitsu
+ss://85443204-3ffb-4b46-8bee-c1c1125c5941@nl1.shemrongold.com:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=hmlIR-wKRjKr4fkO1DVyZqkAdARn3AWnl-CUxcOYGDo&security=reality&sid=f0c4279ba5770be1&sni=www.microsoft.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B7%20@Koshitsu
 ss://90157a5na861n917v6278s51827ab717w818k19z
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Yy9id3JhRnRYenRXTVhZcjIrMWZuRjZGM3NmVFpTSVRGUmpNdDdQMXVwWT0@34.247.66.20:443#%F0%9F%87%A9%F0%9F%87%AA%40Koshitsu
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMU5kcUNLNXdQN1VDNE1kNGFScA@43.173.115.131:36666#%F0%9F%87%BA%F0%9F%87%B8%20@Koshitsu
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMU5kcUNLNXdQN1VDNE1kNGFScA@43.173.115.131:36666#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20SS%20%7C%202039
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpfWmNIUDZLNS1adTlZS1g3VV9EQkxn@78.232.2.249:2083#Germany%20%F0%9F%87%A9%F0%9F%87%AA%E2%9A%A1%EF%B8%8F
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.48.123:19999#%F0%9F%87%BA%F0%9F%87%B8%20%20%40Koshitsu
@@ -20,4 +24,16 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.98:19999#%F0%9F%87%BA%F0%9F%87%B8%20%20%40Koshitsu
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.101.121:19999#%F0%9F%87%BA%F0%9F%87%B8%20%20%40Koshitsu
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.27:19999#%F0%9F%87%BA%F0%9F%87%B8%20%20%40Koshitsu
+ss://cff8a6c7-0a3f-44b1-a933-6cdf7c33e344@192.204.39.35:443?security=reality&encryption=none&pbk=2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=24aec0f90c10846c#%F0%9F%87%BA%F0%9F%87%B8%40Koshitsu
+ss://d7ceaf26-59f6-44ac-b2c5-60abd815ae3e@103.38.83.82:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Fu3ULyVGHHyfSLo0GbCRFzA-uLN2peJYY8TOak1271A&security=reality&sid=c6950dfa6f3bd156&sni=www.microsoft.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20@Koshitsu
+vless://129d2744-ba0e-4d71-89bf-fd25bdbe1abb@38.189.62.62:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg&security=reality&sid=ce8ab04b&sni=www.nvidia.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20@Koshitsu
+vless://292a5f6f-4f9b-41dd-829f-72d1723964a4@37.221.92.188:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=wDByNFivuEKrAQv0NpHi7QMHuTYndZ9qOlWgXrlmjw&security=reality&sid=b17b77b6542bfa80&sni=nl2.media-files.ru&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20@Koshitsu
+vless://292a5f6f-4f9b-41dd-829f-72d1723964a4@nl2.media-files.ru:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=wDByNFivuEKrAQv0NpHi7QMHuTYndZ9qOlWgXrlmjw&security=reality&sid=52bc224964&sni=nl2.media-files.ru&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20@Koshitsu
+vless://3a64969c-f577-4d40-bed2-8d33b9c47783@95.169.4.17:27431?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY&security=reality&sid=993414f0bb&sni=intel.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20@Koshitsu
+vless://3a64969c-f577-4d40-bed2-8d33b9c47783@95.169.4.17:27431?security=reality&encryption=none&pbk=v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=intel.com&sid=993414f0bb#%F0%9F%87%BA%F0%9F%87%B8%40Koshitsu
+vless://7f23e991-37ac-4714-9abb-e5b1bf8b1161@192.220.35.23:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=eqsVdvVdKt-E9SrP8jPaQSVE6f0oPYjNJWTxKGkXPRI&security=reality&sid=6eb42a46a2e0564e&sni=www.apple.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20@Koshitsu
+vless://85443204-3ffb-4b46-8bee-c1c1125c5941@nl1.shemrongold.com:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=hmlIR-wKRjKr4fkO1DVyZqkAdARn3AWnl-CUxcOYGDo&security=reality&sid=f0c4279ba5770be1&sni=www.microsoft.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B7%20@Koshitsu
 vless://90157a5na861n917v6278s51827ab717w818k19z
+vless://a74d148e-879b-4390-8b7b-44da8c5a28c1@198.44.20.164:18451?encryption=none&fp=chrome&pbk=Qu-YdMfunGb6xHJ7mBlhsyWLXht94YeHeBIcxx0GFEY&security=reality&sid=91a4e586&sni=www.microsoft.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20@Koshitsu
+vless://cff8a6c7-0a3f-44b1-a933-6cdf7c33e344@192.204.39.35:443?security=reality&encryption=none&pbk=2qI9UnDWuu_nPLZ-00Amu-Kj4eWK5wvL19p96HWMUT4&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=24aec0f90c10846c#%F0%9F%87%BA%F0%9F%87%B8%40Koshitsu
+vless://d7ceaf26-59f6-44ac-b2c5-60abd815ae3e@103.38.83.82:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=Fu3ULyVGHHyfSLo0GbCRFzA-uLN2peJYY8TOak1271A&security=reality&sid=c6950dfa6f3bd156&sni=www.microsoft.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20@Koshitsu
